@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/p5-AnyPAN-Storage-S3/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/p5-AnyPAN-Storage-S3/actions)
 # NAME
 
 AnyPAN::Storage::S3 - AnyPAN storage plugin for Amazon S3
